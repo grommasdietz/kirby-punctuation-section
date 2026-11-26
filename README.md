@@ -1,6 +1,6 @@
-![Kirby Punctuation Section](./.github/kirby-punctuation-section.png)
+![Kirby Punctuation Field](./.github/kirby-punctuation-section.png)
 
-# Kirby Punctuation Field — Kirby 6 preview
+# Kirby Punctuation Field
 
 This plugin provides a simple, **customizable** display field for your Kirby project from which your customers can quickly add punctuation to their text or writer fields.
 
@@ -15,7 +15,7 @@ By default, clicking one of the punctuation buttons will insert the character at
 
 ## Requirements
 
-Requires Kirby 6 and PHP 8.3+. This maintained fork keeps Kirby 5 support on `main`; the Kirby 6 preview uses Vue 3 and kirbyup 4 (Node 24, pnpm 12). Johann Schopplich remains the original author; the MIT license is retained.
+Requires Kirby 6 and PHP 8.3+. This maintained fork uses Vue 3 and kirbyup 4 (Node 24, pnpm 12). Johann Schopplich remains the original author; the MIT license is retained.
 
 ## Installation
 
@@ -23,7 +23,7 @@ Requires Kirby 6 and PHP 8.3+. This maintained fork keeps Kirby 5 support on `ma
 
 ```bash
 composer config repositories.punctuation vcs https://github.com/grommasdietz/kirby-punctuation-section
-composer require johannschopplich/kirby-punctuation-section:dev-kirby-6
+composer require johannschopplich/kirby-punctuation-section:dev-main
 ```
 
 ### Download
@@ -74,11 +74,13 @@ clipboard: true
 
 Just like other Kirby built-in fields, the `label` and `help` fields can be translated.
 
-You can use either locale arrays (`de`, `en`, …) or translation keys:
+You can use language maps or translation keys registered by your project.
 
 ```yaml
 type: punctuation
-label: punctuation.section.label
+label:
+  de: Typografie
+  en: Typography
 fieldsets:
   - category:
     label: punctuation.soft-hyphen.label
