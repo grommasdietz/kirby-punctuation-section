@@ -153,7 +153,7 @@ export default {
     <k-box :theme="theme">
       <div class="container kps-space-y-1">
         <div v-for="(category, index) in fieldsets" :key="index" class="group">
-          <div class="kps-flex kps-items-center kps-gap-2">
+          <div class="kps-flex kps-items-baseline kps-gap-2">
             <span>{{ category.label }}:</span>
             <k-button-group class="kps-gap-1">
               <k-button
@@ -188,6 +188,10 @@ export default {
 </template>
 
 <style scoped>
+:deep(.k-button-text) {
+  min-inline-size: 1rem;
+}
+
 .container {
   container-type: inline-size;
   width: 100%;

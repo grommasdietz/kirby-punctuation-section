@@ -38,6 +38,17 @@ fields:
 withPanel({ blueprint }, async ({ page, root }) => {
   const legend = page.locator(".k-field-name-legend");
   await expect(legend).toContainText("Insert punctuation");
+  await expect(legend.locator(".group > div").first()).toHaveCSS(
+    "align-items",
+    "baseline",
+  );
+  const rem = await page
+    .locator("html")
+    .evaluate((html) => getComputedStyle(html).fontSize);
+  await expect(legend.locator(".k-button-text").first()).toHaveCSS(
+    "min-inline-size",
+    rem,
+  );
   await expect(legend.locator(".hidden-characters")).toHaveText("ABC 123");
   await expect(legend.locator("img")).toHaveCount(0);
   assert.equal(await page.evaluate(() => window.punctuationXss), undefined);
