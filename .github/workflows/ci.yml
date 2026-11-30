@@ -3,7 +3,7 @@ name: Kirby 6 verification
 on:
   pull_request:
   push:
-    branches: [kirby-6]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
