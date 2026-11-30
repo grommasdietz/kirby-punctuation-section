@@ -15,7 +15,7 @@ By default, clicking one of the punctuation buttons will insert the character at
 
 ## Requirements
 
-Requires Kirby 6 and PHP 8.3+. This maintained fork uses Vue 3 and kirbyup 4 (Node 24, pnpm 12). Johann Schopplich remains the original author; the MIT license is retained.
+Requires Kirby 6 and PHP 8.3+. This maintained fork uses Vue 3 and kirbyup 4 (Node 26, pnpm 12). Johann Schopplich remains the original author; the MIT license is retained.
 
 ## Installation
 
