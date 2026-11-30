@@ -19,3 +19,6 @@
 /tests/*/tmp
 /tools/**/vendor
 /index.dev.js
+
+# Kirby license keys
+.license
